@@ -58,6 +58,7 @@ outputDir: `${runOutputDir}/artifacts`,
       },
       // grep: "@ind", // to run tests with @ind tag
       // testMatch: 'POMTestSerialMode.spec.ts'
+      testMatch: 'apsrtc.spec.ts',
       // testMatch: 'POMWithDDT.spec.ts'
       //      // testMatch:'CreateDelete.spec.ts'
  } ],
